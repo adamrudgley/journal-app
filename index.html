@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width", inital-scale="1.0">
+    <title>My Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- List view - shows all entries -->
+         <div id="list-view">
+            <div class="header">
+                <h1>My Journal</h1>
+                <button id="new-entry-btn">+ New Entry</button>
+            </div>
+            <ul id="entry-list"></ul>
+            <p id="empty-message">No entries yet. Click New Entry to get started</p>
+    </div>
+    
+    <!-- Editor view - write or edit an entry-->
+     <div id="editor-view" class="hidden">
+        <div class="header">
+            <button id="back-btn">Back</button>
+            <button id="save-btn">Save</button>
+     </div>
+     <input type="text" id="entry-title" placeholder="Title...">
+     <textarea id="entry-body" placeholder="Write your entry..."></textarea>
+    </div>
+
+    <!-- Detail view - read a single entry -->
+     <div id="detail-view" class="hidden">
+        <div class="header">
+            <button id="detail-back-btn">Back</button>
+            <div>
+                <button id="edit-btn">Edit</button>
+                <button id="delete-btn">Delete</button>
+            </div>
+        </div>
+        <h2 id="detail-title"></h2>
+        <p id="detail-date"></p>
+        <p id="detail-body"></p>
+     </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
